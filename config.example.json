@@ -1,0 +1,12 @@
+{
+  "BOT": {
+    "SAP": {
+      "USER": "changeme",
+      "PASSWORD": "changeme"
+    },
+    "CASE": {
+      "USER": "changeme",
+      "PASSWORD": "changeme"
+    }
+  }
+}

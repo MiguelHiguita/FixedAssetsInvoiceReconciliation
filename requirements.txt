@@ -1,0 +1,12 @@
+pandas
+openpyxl
+requests
+urllib3
+pywin32
+psutil
+selenium
+undetected-chromedriver
+websocket-client
+pdfplumber
+tkcalendar
+pytest
